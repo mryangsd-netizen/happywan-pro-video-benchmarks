@@ -1,0 +1,5 @@
+site_name: "HappyWan Pro Technical Documentation"
+site_url: "https://happywanpro.com/"
+docs_dir: rtd-docs
+nav:
+  - Overview: index.md
