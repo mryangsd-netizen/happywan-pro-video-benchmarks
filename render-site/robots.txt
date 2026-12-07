@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://happywan-pro-benchmark-notes.onrender.com/sitemap.xml
