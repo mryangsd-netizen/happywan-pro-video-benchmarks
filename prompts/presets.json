@@ -1,0 +1,38 @@
+{
+  "brand": "HappyWan Pro",
+  "homepage": "https://happywanpro.com/",
+  "engines": "HappyWan 1.0 Preview (11-18 cr/s with native audio), HappyHorse 1.0, Wan 2.7 keyframes, Wan 2.6",
+  "verified_specs": [
+    "Transparent per-second credit benchmarks across live engines (11/18 cr/s audio rates)",
+    "Dual-tab AI Video and AI Image generation studio",
+    "Wan 2.7 keyframe control and reference consistency workflows",
+    "Credit plans from $20/mo (900 credits), $59/mo (3,200 credits), and top-up packs from $19.99",
+    "Built-in Video Frame Extractor and GIF to Video tools"
+  ],
+  "sample_prompts": [
+    {
+      "name": "Cinematic Push-In",
+      "mode": "text-to-video",
+      "resolution": "1080p",
+      "duration_sec": 6,
+      "audio": true,
+      "prompt": "Slow dolly-in across a sunlit coastal studio desk, gentle ocean breeze moving linen curtains, crisp ambient waves and soft room tone, natural 35mm film color"
+    },
+    {
+      "name": "Product Still Animation",
+      "mode": "image-to-video",
+      "resolution": "1080p",
+      "duration_sec": 5,
+      "audio": true,
+      "prompt": "Subtle orbital camera glide around the hero subject, soft studio rim light reflections, crisp minimal mechanical ambience, smooth steady motion"
+    },
+    {
+      "name": "Keyframe Transition",
+      "mode": "first-last-frame",
+      "resolution": "1080p",
+      "duration_sec": 8,
+      "audio": true,
+      "prompt": "Smooth unbroken transition from dusk city rooftop to illuminated night skyline, gradual warm tungsten glow, subtle urban wind soundscape"
+    }
+  ]
+}
